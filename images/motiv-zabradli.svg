@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" width="640" height="760" role="img" aria-label="Schody se zábradlím stoupající vzhůru">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffaf2"/>
+      <stop offset="1" stop-color="#f3e7d6"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e7a877"/>
+      <stop offset="1" stop-color="#cf7a58"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="760" rx="18" fill="url(#sky)"/>
+  <!-- vycházející slunce / naděje -->
+  <circle cx="468" cy="206" r="118" fill="url(#sun)" opacity="0.28"/>
+  <circle cx="468" cy="206" r="74" fill="#cf7a58" opacity="0.32"/>
+  <!-- schody stoupající zleva dolů doprava nahoru -->
+  <g fill="none" stroke="#8e3f26" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 690 H190 V610 H300 V530 H410 V450 H520 V370 H600" opacity="0.9"/>
+    <!-- podstupnice (jemné) -->
+    <path d="M190 690 V610 M300 610 V530 M410 530 V450 M520 450 V370" opacity="0.32"/>
+  </g>
+  <!-- zábradlí — plynulá linka kopírující schody, terakota -->
+  <path d="M70 590 C140 590 150 510 220 510 C280 510 300 430 360 430 C420 430 440 350 500 350 C545 350 560 285 600 270"
+        fill="none" stroke="#b85c3c" stroke-width="6" stroke-linecap="round"/>
+  <!-- sloupky zábradlí -->
+  <g stroke="#b85c3c" stroke-width="3" stroke-linecap="round" opacity="0.55">
+    <line x1="130" y1="650" x2="142" y2="572"/>
+    <line x1="250" y1="572" x2="262" y2="494"/>
+    <line x1="360" y1="490" x2="372" y2="416"/>
+    <line x1="470" y1="412" x2="482" y2="338"/>
+    <line x1="565" y1="332" x2="577" y2="280"/>
+  </g>
+  <!-- jdoucí postava (abstraktní bod / klient) -->
+  <circle cx="118" cy="640" r="11" fill="#6f7a5e"/>
+</svg>
